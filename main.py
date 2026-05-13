@@ -23,7 +23,8 @@ class Main:
 
 #Ends the game
 def end_game(player):
-    print(f"Congratulations, {player.name}! You have successfully completed the game! Just remember, that you get to choose what happens next.... - The Glitch ")
+    print(f"Congratulations, {player.name}! You have successfully completed the game! Just remember, that you get to choose what happens next.... - The Glitch \n")
+    print("Game made by Tim B ")
     input()
 
 #Connect every room with doors 
@@ -168,7 +169,7 @@ def main(game, player):
 #Item initialization
 ram = Item("RAM", "The strange black bar has holes on the bottom and seems to vibrate. ", True)
 gpu = Item("GPU", "The large, heavy black rectangle has a small slot at the bottom. ", True)
-windowsActivationKey = Item("Windows Activation Key", "The small chip has the numbers '0817' on it - You might want to remember that. ", True)
+windowsActivationKey = Item("Windows Activation Key", "The small chip has the numbers \033[33m'0817'\033[0m on it - You might want to remember that. ", True)
 troubleshooter = Item("Hotfix", "The futuristic AK-47 styled item has a small trigger and blue highlights ", False)
 
 #Puzzle initialization 
